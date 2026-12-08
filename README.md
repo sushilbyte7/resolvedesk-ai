@@ -19,6 +19,11 @@ agents, SLA timers with customer ratings, and a knowledge-base editor that re-in
 articles the moment they are saved. The seed data is a fictional Indian e-commerce store, because that is the
 support inbox I can picture clearly.
 
+**Live demo:** https://resolvedesk-ai-745fe.containers.snapdeploy.app
+(agent login `sushil` / `resolvedesk-demo`, customer page at `/help`).
+It runs on a free container that sleeps after 15 minutes idle, so the
+first open can take a minute to wake up. Demo data resets on restart.
+
 ## How the AI part works
 
 Retrieval is embeddings, not keywords. Knowledge-base articles and resolved tickets
