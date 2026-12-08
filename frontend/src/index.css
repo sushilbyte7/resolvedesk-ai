@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Satoshi (Fontshare, Indian Type Foundry) — self-hosted, only the weights
+   used. The woff2 files are downloaded at build time by
+   scripts/fetch-fonts.mjs and are not committed to the repo. */
+@font-face {
+  font-family: "Satoshi";
+  src: url("./assets/fonts/satoshi-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("./assets/fonts/satoshi-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("./assets/fonts/satoshi-700.woff2") format("woff2");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ResolveDesk palette: warm cream canvas, charcoal ink, hairline borders,
+   one blue accent for actions, a restrained orange reserved for AI moments.
+   Quiet chrome, colour lives in the content. */
+@theme {
+  --color-canvas: #f5f1ec;
+  --color-panel: #faf8f4;
+  --color-card: #ffffff;
+  --color-ink: #1a1a18;
+  --color-body: #44423d;
+  --color-muted: #837f76;
+  --color-line: #e3ddd2;
+  --color-accent: #286efa;
+  --color-accent-soft: #e8f0fe;
+  --color-ai: #d9480f;
+  --color-ai-soft: #fdf1e7;
+  --font-sans: "Satoshi", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-body);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { scrollbar-width: thin; scrollbar-color: #cfc8ba transparent; }

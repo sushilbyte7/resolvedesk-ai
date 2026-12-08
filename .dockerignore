@@ -1,0 +1,13 @@
+.git
+**/node_modules
+**/dist
+**/.venv
+**/__pycache__
+*.pyc
+.env
+backend/db.sqlite3
+backend/qdrant_data
+backend/staticfiles
+frontend/test-results
+frontend/playwright-report
+frontend/src/assets/fonts/*.woff2

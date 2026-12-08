@@ -1,0 +1,10 @@
+Django>=5.0,<5.2
+djangorestframework
+django-cors-headers
+scikit-learn
+pandas
+psycopg2-binary
+gunicorn
+fastembed
+qdrant-client
+whitenoise

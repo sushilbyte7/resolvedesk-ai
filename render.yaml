@@ -1,0 +1,21 @@
+# Render blueprint — free tier, single Docker web service.
+# Deploy: Render dashboard -> New -> Blueprint -> pick this repo.
+# The free instance sleeps after ~15 min idle; first request after that
+# takes ~50s to wake (cold start). Disk is ephemeral: demo data reseeds
+# on every redeploy/restart.
+services:
+  - type: web
+    name: resolvedesk-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health/
+    envVars:
+      - key: DJANGO_DEBUG
+        value: "0"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      # Optional: set in the dashboard to enable Gemini-written drafts.
+      # Everything works without it (extractive drafts, local eval).
+      - key: GEMINI_API_KEY
+        sync: false

@@ -1,0 +1,9 @@
+# Optional: real RAGAS evaluation with a Gemini judge.
+# Only needed if you set GEMINI_API_KEY and want the AI quality page to
+# run the actual RAGAS library instead of the local embedding metrics.
+# Kept separate because ragas pulls a heavy dependency tree.
+#   pip install -r requirements-eval.txt
+ragas>=0.2
+langchain-google-genai
+langchain-community
+sentence-transformers

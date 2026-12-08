@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.DS_Store
+
+backend/qdrant_data/
+backend/staticfiles/
+frontend/test-results/
+frontend/playwright-report/
+# Satoshi woff2 files are downloaded at build time
+# (frontend/scripts/fetch-fonts.mjs), never committed.
+frontend/src/assets/fonts/*.woff2
