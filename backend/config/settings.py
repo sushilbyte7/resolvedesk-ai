@@ -91,7 +91,9 @@ REST_FRAMEWORK = {
     ],
 }
 
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+if GEMINI_API_KEY.lower() in {"disabled", "none", "placeholder", "changeme"}:
+    GEMINI_API_KEY = ""  # some hosts force a value; these mean "no key"
 
 # Embeddings + Qdrant (Phase 2). QDRANT_URL set -> server mode (docker
 # compose). Empty -> Qdrant local embedded mode at QDRANT_PATH, so the app
