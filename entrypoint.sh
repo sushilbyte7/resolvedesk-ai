@@ -4,7 +4,7 @@
 # then serve. On Render's free tier the disk is ephemeral, so this runs
 # on every redeploy/restart and the demo data resets — by design.
 set -e
-cd /app
+cd "$(dirname "$0")"
 
 python manage.py migrate --noinput
 python manage.py seed
